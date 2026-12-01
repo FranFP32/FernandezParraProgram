@@ -11,7 +11,7 @@ public class Punto {
     }
 
     public Punto(int x) {
-        this(x, x * 2);//asi  esta puesto X , y despues de la , se calcula la Y
+        this(x, x * 2);//asi  esta puesto X , y despues de la , se calcula la Y x*2 es el valor de X
         System.out.println("B");
     }
 
