@@ -31,7 +31,8 @@ public class Figura {
         System.out.println("Constructor 3");
     }
 
-        /*SI NO PONEMOS GETTER AND SETTER NO PODEMOS TOCAR LOS ATRIBUTOS FUERA DE LA CLASE */
+        /*SI NO PONEMOS GETTER AND SETTER NO PODEMOS TOCAR LOS ATRIBUTOS FUERA DE LA CLASE
+         */
 
     /*Con esto retornamos el valor al main */
     public int getNumLados() {
