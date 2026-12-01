@@ -1,7 +1,7 @@
 package U2;
 
 import java.util.Scanner;
-
+//Ejercicio del Asiento_8//
 public class SwitchConString {
     /*preguntamos ¿Comida?
      * y en el switch ponemos patatas -> si me gusta ; alcachofas-> ni fu ni fa; macarrones->con tomatico; sushi-> de salmon*/
