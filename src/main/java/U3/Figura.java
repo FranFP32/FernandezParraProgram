@@ -33,12 +33,14 @@ public class Figura {
 
 
 
-
+    /*Con esto retornamos el valor al main */
     public int getNumLados() {
         return numLados;
     }
 
+    /*Con esto  almaceno los datos que le paso a los atributos */
     public void setNumLados(int numLados) {
+
         if (numLados<=0){
             System.out.println("El numero de lados no puede ser  0 o menos");
             this.numLados = 0;
