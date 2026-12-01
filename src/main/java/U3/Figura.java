@@ -4,6 +4,36 @@ public class Figura {
     public int numLados;
     public String color;
 
+    public Figura() {
+        this(0,"blanco");
+       /*constructor vacio
+       * me devuelve esto cuando no el paso ningun valor*/
+    }
+    public Figura(int numLados){
+        this(numLados,"blanco");
+        System.out.println("Constructor 1");
+
+        /*
+        *llama al constructor 3 porque tengo el numero de lados
+        *  para llamar constructor 2 tendria que pasarle  desde este
+        * con el String del color
+        * */
+    }
+    public Figura(String color) {
+        this(0,color);
+        System.out.println("Constructor 2");
+    }
+
+    public Figura(int numLados, String color) {
+        this.numLados = numLados;
+        this.color = color;
+        //constructor del objet
+        System.out.println("Constructor 3");
+    }
+
+
+
+
     public int getNumLados() {
         return numLados;
     }

@@ -1,5 +1,7 @@
 package U3;
 
+import java.awt.*;
+
 public class U3Ej5 {
     static void main() {
         Figura f1=new Figura();
