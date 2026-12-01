@@ -11,7 +11,7 @@ public class Figura {
     }
     public Figura(int numLados){
         this(numLados,"blanco");
-        System.out.println("Constructor 1");
+        //System.out.println("Constructor 1");
 
         /*
         *llama al constructor 3 porque tengo el numero de lados
@@ -21,14 +21,14 @@ public class Figura {
     }
     public Figura(String color) {
         this(0,color);
-        System.out.println("Constructor 2");
+        //System.out.println("Constructor 2");
     }
 
     public Figura(int numLados, String color) {
         this.numLados = numLados;
         this.color = color;
         //constructor del objet
-        System.out.println("Constructor 3");
+       // System.out.println("Constructor 3");
     }
 
         /*SI NO PONEMOS GETTER AND SETTER NO PODEMOS TOCAR LOS ATRIBUTOS FUERA DE LA CLASE
@@ -58,4 +58,5 @@ public class Figura {
     public void setColor(String color) {
         this.color = color;
     }
+
 }
