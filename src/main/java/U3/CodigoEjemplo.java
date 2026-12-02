@@ -6,5 +6,8 @@ public class CodigoEjemplo {
         Figura f2 = f1;              // f2 apunta al MISMO objeto que f1
         f2.setColor("azul");
         System.out.println(f1.getColor());
+        Figura f3=f1;
+        f3.setColor("azul");
+        System.out.println(f1.getColor());
     }
 }
