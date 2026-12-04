@@ -58,5 +58,4 @@ public class Figura {
     public void setColor(String color) {
         this.color = color;
     }
-
 }
