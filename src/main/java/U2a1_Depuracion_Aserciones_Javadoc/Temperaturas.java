@@ -37,6 +37,7 @@ public class Temperaturas {
                 break;
             case 3:
                 nombre = "miércoles";
+                break;
             case 4:
                 nombre = "jueves";
                 break;
