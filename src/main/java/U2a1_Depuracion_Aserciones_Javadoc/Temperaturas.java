@@ -1,6 +1,4 @@
 package U2a1_Depuracion_Aserciones_Javadoc;
-
-
 import java.util.Scanner;
 /**
  * Registro de las temperaturas máximas de una semana.
