@@ -1,4 +1,5 @@
 package U2a1_Depuracion_Aserciones_Javadoc;
+
 import java.util.Scanner;
 /**
  * Registro de las temperaturas máximas de una semana.
@@ -58,8 +59,7 @@ public class Temperaturas {
         return temp < 0;
     }
     public static double calcularMedia(int suma, int dias) {
-        /*falta castear la suma como un double, asi evitamos la perdida de informacion*/
-        double media = (double)(suma) / dias;
+        double media = suma / dias;
         return media;
     }
     public static int leerEntero(Scanner sc, String mensaje, int min, int max) {
@@ -79,3 +79,4 @@ public class Temperaturas {
         return valor;
     }
 }
+
