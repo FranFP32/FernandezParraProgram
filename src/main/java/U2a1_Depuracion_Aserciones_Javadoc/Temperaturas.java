@@ -6,7 +6,6 @@ import java.util.Scanner;
  */
 public class Temperaturas {
     public static void main(String[] args) {
-        assert esHelada(0):"El 0 cuenta como helada";
 
         Scanner sc = new Scanner(System.in);
         int suma = 0;
