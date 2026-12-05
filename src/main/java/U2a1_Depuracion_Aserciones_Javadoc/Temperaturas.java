@@ -68,7 +68,8 @@ public class Temperaturas {
         /*que 0 grados se considera helada */
     }
     public static double calcularMedia(int suma, int dias) {
-        double media = suma / dias;
+        /*falta castear la suma como un double, asi evitamos la perdida de informacion*/
+        double media = (double)(suma) / dias;
         return media;
     }
     public static int leerEntero(Scanner sc, String mensaje, int min, int max) {
