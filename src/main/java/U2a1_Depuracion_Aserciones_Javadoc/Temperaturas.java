@@ -14,9 +14,11 @@ public class Temperaturas {
         for (int dia = 1; dia <= 7; dia++) {
             int temp = leerEntero(sc, "Temperatura del " + nombreDia(dia) + ": ", -30, 50);
             suma += temp;
-            if (temp > maxima)
+            if (temp > maxima){
                 maxima = temp;
-            diaMaxima = dia;
+                diaMaxima = dia;
+            }
+                /*al no estar diaMaxima dentro del if no me almacena el dia que es la temperatura maxima*/
             if (esHelada(temp)) {
                 heladas++;
             }
@@ -38,6 +40,9 @@ public class Temperaturas {
             case 3:
                 nombre = "miércoles";
                 break;
+                /**
+                 * al no haber un break antes, cuando entrabamos al swtich retornaba jueves
+                 * */
             case 4:
                 nombre = "jueves";
                 break;
