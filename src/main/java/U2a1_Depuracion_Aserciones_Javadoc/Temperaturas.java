@@ -8,7 +8,9 @@ public class Temperaturas {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         int suma = 0;
-        int maxima = 0;
+        int maxima = -30;
+        /*la maxima al ser -30 , cualquier valor que modifique la maxima se va a convertir en maxima, y esto nos
+        * permite tener la maxima en temperaturas bajo cero la mas cercana a 0 */
         int diaMaxima = 0;
         int heladas = 0;
         for (int dia = 1; dia <= 7; dia++) {
