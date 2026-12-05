@@ -8,11 +8,11 @@ public class Temperaturas {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         int suma = 0;
-        int maxima = 0;
+        int maxima = -30;
         int diaMaxima = 0;
         int heladas = 0;
         for (int dia = 1; dia <= 7; dia++) {
-            int temp = leerEntero(sc, "Temperatura del " + nombreDia(dia) + ": ", -30, 50);
+          int temp = leerEntero(sc, "Temperatura del " + nombreDia(dia) + ": ", -30, 50);
             suma += temp;
             if (temp > maxima){
                 maxima = temp;
@@ -61,7 +61,7 @@ public class Temperaturas {
         return nombre;
     }
     public static boolean esHelada(int temp) {
-        return temp < 0;
+        return temp <= 0;
     }
     public static double calcularMedia(int suma, int dias) {
         double media = suma / dias;
