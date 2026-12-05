@@ -37,6 +37,8 @@ public class Temperaturas {
                 break;
             case 3:
                 nombre = "miércoles";
+                break;
+                /*COMO NO TIENE UN BREAK  SE SALTA AL POR QUE ES EL SIGUIEN CASE QUE TIENE BREAK */
             case 4:
                 nombre = "jueves";
                 break;
