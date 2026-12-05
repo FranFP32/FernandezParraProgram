@@ -58,4 +58,23 @@ public class Figura {
     public void setColor(String color) {
         this.color = color;
     }
+
+    @Override
+    public String toString() {
+        String forma;
+        switch (numLados){
+            case 3:
+                 forma="Triangulo Rojo";
+                break;
+            case 4:
+                forma="Cuadrilatero Verde";
+                break;
+            default:
+                forma="Figura de 7 lados Azul";
+                break;
+
+        }
+        String valorRetorno= forma;
+        return valorRetorno;
+    }
 }
