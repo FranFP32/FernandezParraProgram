@@ -1,4 +1,5 @@
 package U2a1_Depuracion_Aserciones_Javadoc;
+
 import java.util.Scanner;
 /**
  * Registro de las temperaturas máximas de una semana.
@@ -7,15 +8,18 @@ public class Temperaturas {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         int suma = 0;
-        int maxima = 0;
+        int maxima = -30;
         int diaMaxima = 0;
         int heladas = 0;
         for (int dia = 1; dia <= 7; dia++) {
-            int temp = leerEntero(sc, "Temperatura del " + nombreDia(dia) + ": ", -30, 50);
+          int temp = leerEntero(sc, "Temperatura del " + nombreDia(dia) + ": ", -30, 50);
             suma += temp;
-            if (temp > maxima)
+            if (temp > maxima){
                 maxima = temp;
-            diaMaxima = dia;
+                diaMaxima = dia;
+            }
+                /** el diaMaxima al estar fuera del if no ejecutaba correctamente porque el bucle for solo almacenaba
+                 * el ultima dia de cada iteraccion*/
             if (esHelada(temp)) {
                 heladas++;
             }
@@ -37,6 +41,7 @@ public class Temperaturas {
             case 3:
                 nombre = "miércoles";
                 break;
+                /*COMO NO TIENE UN BREAK  SE SALTA AL POR QUE ES EL SIGUIEN CASE QUE TIENE BREAK */
             case 4:
                 nombre = "jueves";
                 break;
@@ -56,7 +61,7 @@ public class Temperaturas {
         return nombre;
     }
     public static boolean esHelada(int temp) {
-        return temp < 0;
+        return temp <= 0;
     }
     public static double calcularMedia(int suma, int dias) {
         double media = suma / dias;
@@ -79,4 +84,3 @@ public class Temperaturas {
         return valor;
     }
 }
-
