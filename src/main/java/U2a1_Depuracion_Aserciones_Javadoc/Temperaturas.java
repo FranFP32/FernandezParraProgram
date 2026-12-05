@@ -62,6 +62,7 @@ public class Temperaturas {
     }
     public static boolean esHelada(int temp) {
         return temp <= 0;
+        /*temp tiene que ser menor o igual a 0 º C para ser una helada*/
     }
     public static double calcularMedia(int suma, int dias) {
         double media = suma / dias;
